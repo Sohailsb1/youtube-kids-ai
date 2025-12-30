@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Floobydoo Image Magic",
+  "description": "A playful and child-safe image editing app powered by Gemini 2.5 Flash Image. Turn your photos into magical Floobydoo-style illustrations!",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
